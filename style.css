@@ -68,7 +68,10 @@ body::after {
     mask-image: linear-gradient(to bottom, black, transparent 82%);
 }
 
-body > .site-header,
+body > .site-header {
+    z-index: 10;
+}
+
 body > main,
 body > .site-footer {
     position: relative;
@@ -821,6 +824,85 @@ p {
     grid-row: 5;
 }
 
+.hackathon-section {
+    border-top: 1px solid var(--line);
+}
+
+.hackathon-gallery {
+    display: grid;
+    margin-top: 42px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.hackathon-card {
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    background: rgba(23, 26, 22, 0.82);
+    transition: border-color 200ms ease, transform 200ms ease;
+}
+
+.hackathon-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(198, 243, 106, 0.42);
+}
+
+.hackathon-card-link {
+    display: block;
+    height: 100%;
+    color: inherit;
+    text-decoration: none;
+}
+
+.hackathon-card img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    transition: transform 350ms ease;
+}
+
+.hackathon-card:hover img {
+    transform: scale(1.025);
+}
+
+.hackathon-card-copy {
+    padding: 21px 22px 23px;
+}
+
+.hackathon-card-copy h3 {
+    margin: 8px 0 7px;
+    font-size: 17px;
+    font-weight: 600;
+    letter-spacing: -0.035em;
+}
+
+.hackathon-card-copy p {
+    min-height: 42px;
+    margin-bottom: 15px;
+    color: var(--ink-soft);
+    font-size: 11px;
+}
+
+.hackathon-post-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    color: var(--ink);
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.hackathon-post-link > span {
+    color: var(--accent);
+    transition: transform 180ms ease;
+}
+
+.hackathon-card:hover .hackathon-post-link > span {
+    transform: translate(2px, -2px);
+}
+
 .project-topline {
     display: flex;
     margin-bottom: 26px;
@@ -1430,6 +1512,14 @@ p {
     transition-delay: 210ms;
 }
 
+.hackathon-gallery > [data-reveal]:nth-child(2) {
+    transition-delay: 80ms;
+}
+
+.hackathon-gallery > [data-reveal]:nth-child(3) {
+    transition-delay: 160ms;
+}
+
 @media (min-width: 1500px) {
     .hero {
         min-height: 800px;
@@ -1457,6 +1547,10 @@ p {
 
     .project-feature-layout {
         gap: 25px;
+    }
+
+    .hackathon-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
     .project-visual {
@@ -1646,6 +1740,10 @@ p {
     }
 
     .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hackathon-gallery {
         grid-template-columns: 1fr;
     }
 
