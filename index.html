@@ -1,606 +1,347 @@
-```html
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Alok Rana | Frontend Developer</title>
-
-    <meta name="description"
-        content="Alok Rana Portfolio - Frontend Developer & Python Developer">
-
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#10120f">
+    <meta name="description" content="Alok Rana is a computer science student building Python web applications, defensive security tools, and developer tooling, including the Hacktoberfest team project Akkco Code.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Alok Rana — Software Developer">
+    <meta property="og:description" content="Computer science student building Python web applications, defensive security tools, and developer tooling, including the Hacktoberfest team project Akkco Code.">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Alok Rana — Software Developer">
+    <meta name="twitter:description" content="Computer science student building thoughtful web applications, Python software, and defensive security tools.">
+    <title>Alok Rana — Software Developer</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
-        rel="stylesheet">
-
-    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css"
-        rel="stylesheet">
+    <script src="script.js" defer></script>
 </head>
-
 <body>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-    <!-- Background Blur -->
-    <div class="bg-blur blur-1"></div>
-    <div class="bg-blur blur-2"></div>
-
-    <!-- Custom Cursor -->
-    <div class="cursor"></div>
-
-    <!-- Navbar -->
-    <header class="header">
-
-        <nav class="navbar">
-
-            <div class="logo">
-                ALOK<span>.</span>
-            </div>
-
-            <ul class="nav-links">
-
-                <li>
-                    <a href="#about">About</a>
-                </li>
-
-                <li>
-                    <a href="#skills">Skills</a>
-                </li>
-
-                <li>
-                    <a href="#projects">Projects</a>
-                </li>
-
-                <li>
-                    <a href="#experience">Experience</a>
-                </li>
-
-                <li>
-                    <a href="#contact">Contact</a>
-                </li>
-
-            </ul>
-
-            <a href="resume.pdf"
-                target="_blank"
-                class="resume-btn">
-
-                Resume
-
+    <header class="site-header">
+        <nav class="nav-shell" aria-label="Main navigation">
+            <a class="brand" href="#home" aria-label="Alok Rana, home">
+                <span class="brand-mark" aria-hidden="true">A</span>
+                <span>Alok Rana<span class="brand-period">.</span></span>
             </a>
 
-        </nav>
+            <button class="menu-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false" aria-label="Open navigation">
+                <span></span>
+                <span></span>
+            </button>
 
+            <div class="nav-links" id="primary-navigation">
+                <a href="#work">Work</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#journey">Journey</a>
+                <a class="nav-contact" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+            </div>
+        </nav>
     </header>
 
-    <!-- Hero Section -->
-
-    <section class="hero">
-
-        <div class="hero-left">
-
-            <span class="hero-tag">
-                Frontend Developer • Python Developer
-            </span>
-
-            <h1>
-
-                Building Modern
-
-                <span>
-                    Digital Experiences
-                </span>
-
-            </h1>
-
-            <p>
-
-                Passionate developer creating
-                responsive websites,
-                interactive user interfaces,
-                API integrations and modern
-                web applications.
-
-            </p>
-
-            <div class="hero-buttons">
-
-                <a href="#projects"
-                    class="primary-btn">
-
-                    View Projects
-
-                </a>
-
-                <a href="resume.pdf"
-                    target="_blank"
-                    class="secondary-btn">
-
-                    Download Resume
-
-                </a>
-
-            </div>
-
-            <div class="hero-stats">
-
-                <div>
-
-                    <h3>8+</h3>
-
-                    <span>
-                        Projects
-                    </span>
-
+    <main id="main">
+        <section class="hero page-width" id="home" aria-labelledby="hero-title">
+            <div class="hero-copy">
+                <p class="eyebrow"><span class="eyebrow-line"></span> ASPIRING SOFTWARE DEVELOPER <span class="eyebrow-divider">/</span> DEHRADUN, INDIA</p>
+                <h1 id="hero-title">I build software with <span>clarity</span> and purpose.</h1>
+                <p class="hero-description">I'm Alok, a computer science student building thoughtful web experiences, practical Python applications, and tools for developers and defensive security.</p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#work">Explore selected work <span aria-hidden="true">↓</span></a>
+                    <a class="button button-quiet" href="resume.pdf?v=20261202" download>Download résumé <span aria-hidden="true">↗</span></a>
                 </div>
-
-                <div>
-
-                    <h3>3</h3>
-
-                    <span>
-                        Internships
-                    </span>
-
+                <div class="hero-socials" aria-label="Social profiles">
+                    <a href="https://github.com/alok-rana10" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                    <a href="https://www.linkedin.com/in/alok-rana-219942371/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
                 </div>
-
-                <div>
-
-                    <h3>4+</h3>
-
-                    <span>
-                        Major Apps
-                    </span>
-
-                </div>
-
             </div>
 
-        </div>
-
-        <div class="hero-right">
-
-            <div class="profile-card">
-
-                <img src="profile.jpg"
-                    alt="Alok Rana">
-
-            </div>
-
-        </div>
-
-    </section>
-
-    <!-- About Section -->
-
-    <section id="about"
-        class="about section">
-
-        <div class="section-heading">
-
-            <span>
-                About Me
-            </span>
-
-            <h2>
-                Developer Who Loves Building
-                Real Projects
-            </h2>
-
-        </div>
-
-        <div class="about-grid">
-
-            <div class="glass-card">
-
-                <h3>
-                    Who Am I?
-                </h3>
-
-                <p>
-
-                    I'm Alok Rana,
-                    a Frontend Developer and
-                    Python Programmer passionate
-                    about building modern web
-                    applications and solving
-                    real-world problems through
-                    code.
-
-                </p>
-
-            </div>
-
-            <div class="glass-card">
-
-                <h3>
-                    What I Do
-                </h3>
-
-                <p>
-
-                    I create responsive websites,
-                    API based applications,
-                    automation tools and modern
-                    user experiences with a focus
-                    on performance and design.
-
-                </p>
-
-            </div>
-
-            <div class="glass-card">
-
-                <h3>
-                    Technologies
-                </h3>
-
-                <p>
-
-                    HTML, CSS, JavaScript,
-                    Python, MySQL, Git,
-                    GitHub, REST APIs and
-                    Responsive Design.
-
-                </p>
-
-            </div>
-
-        </div>
-
-    </section>
-
-    <!-- SKILLS SECTION STARTS HERE -->
-```
-```html
-    <!-- Skills Section -->
-
-    <section id="skills" class="skills section">
-
-        <div class="section-heading">
-
-            <span>Skills</span>
-
-            <h2>Technologies I Work With</h2>
-
-        </div>
-
-        <div class="skills-container">
-
-            <span>HTML</span>
-            <span>CSS</span>
-            <span>JavaScript</span>
-            <span>Python</span>
-            <span>MySQL</span>
-            <span>Git</span>
-            <span>GitHub</span>
-            <span>REST APIs</span>
-            <span>Responsive Design</span>
-            <span>VS Code</span>
-            <span>PyCharm</span>
-
-        </div>
-
-    </section>
-
-    <!-- Projects Section -->
-
-    <section id="projects" class="projects section">
-
-        <div class="section-heading">
-
-            <span>Projects</span>
-
-            <h2>Featured Work</h2>
-
-        </div>
-
-        <div class="projects-grid">
-
-            <!-- ISRO Project -->
-
-            <div class="project-card featured">
-
-                <div class="project-content">
-
-                    <h3>
-                        🚀 ISRO Mission Explorer
-                    </h3>
-
-                    <p>
-
-                        Interactive ISRO mission explorer built
-                        using API integration with mission details,
-                        launch information, search functionality and
-                        advanced error handling.
-
-                    </p>
-
-                    <div class="project-tags">
-
-                        <span>API</span>
-                        <span>JavaScript</span>
-                        <span>Responsive</span>
-
+            <div class="hero-visual">
+                <div class="visual-index" aria-hidden="true"><span>01</span><span>PORTFOLIO / PROFILE</span></div>
+                <div class="hero-code-window" aria-hidden="true">
+                    <div class="code-window-bar">
+                        <span class="window-dot"></span><span class="window-dot"></span><span class="window-dot"></span>
+                        <span class="code-window-name">principles.ts</span>
+                        <span class="code-window-language">TS</span>
                     </div>
-
-                    <div class="project-buttons">
-
-                        <a href="https://alok-rana10.github.io/API_intergration/"
-                            target="_blank"
-                            class="live-btn">
-
-                            Live Demo
-
-                        </a>
-
-                        <a href="https://github.com/alok-rana10/API_intergration"
-                            target="_blank"
-                            class="github-btn">
-
-                            GitHub
-
-                        </a>
-
+                    <pre class="code-sample"><code><span class="code-line"><i>01</i><b>const</b> work = {</span>
+<span class="code-line"><i>02</i>  intent: <em>"useful"</em>,</span>
+<span class="code-line"><i>03</i>  details: <em>"considered"</em>,</span>
+<span class="code-line"><i>04</i>  systems: <em>"reliable"</em>,</span>
+<span class="code-line"><i>05</i>};</span>
+<span class="code-line code-spacer"><i>06</i></span>
+<span class="code-line"><i>07</i><b>export default</b> work;</span></code></pre>
+                    <div class="code-window-footer"><span>BUILD WITH INTENTION</span><span>01 — 07</span></div>
+                </div>
+                <div class="focus-note">
+                    <span class="focus-mark" aria-hidden="true"></span>
+                    <div>
+                        <span class="micro-label">CURRENT FOCUS</span>
+                        <p>Web applications <span>·</span> Python <span>·</span> Defensive tooling</p>
                     </div>
-
                 </div>
-
+                <span class="visual-coordinate" aria-hidden="true">BUILD / LEARN / REFINE</span>
             </div>
+            <a class="scroll-cue" href="#about"><span>SCROLL TO EXPLORE</span><span aria-hidden="true">↓</span></a>
+        </section>
 
-            <!-- Voice Assistant -->
-
-            <div class="project-card">
-
-                <h3>
-                    🎙 Voice Assistant
-                </h3>
-
-                <p>
-
-                    Python-based voice assistant capable of speech
-                    recognition, web search, automation and text-to-speech.
-
-                </p>
-
-                <div class="project-buttons">
-
-                    <a href="https://github.com/alok-rana10/voice_assistant"
-                        target="_blank"
-                        class="github-btn">
-
-                        GitHub
-
-                    </a>
-
+        <section class="section page-width about-section" id="about" aria-labelledby="about-title">
+            <div class="section-intro" data-reveal>
+                <p class="section-index">01 <span>/</span> A LITTLE ABOUT ME</p>
+                <h2 id="about-title">Curiosity, shaped into <em>useful software.</em></h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-copy" data-reveal>
+                    <p class="lead-copy">I enjoy taking a problem from its first rough idea to a clear, working experience.</p>
+                    <p>My work spans frontend development and Python applications, with recent projects exploring data-backed systems and defensive security. I care about making software understandable, dependable, and considered in the details.</p>
+                    <p>I'm currently pursuing a B.Tech in Computer Science &amp; Engineering and building depth through hands-on projects.</p>
                 </div>
-
+                <aside class="about-aside" data-reveal aria-label="Profile details">
+                    <div class="aside-row">
+                        <span class="micro-label">BASED IN</span>
+                        <span>Dehradun, India</span>
+                    </div>
+                    <div class="aside-row">
+                        <span class="micro-label">INTERESTS</span>
+                        <span>Web development<br>Python software<br>Defensive security</span>
+                    </div>
+                    <div class="aside-row">
+                        <span class="micro-label">APPROACH</span>
+                        <span>Learn by building. Keep it clear. Sweat the details.</span>
+                    </div>
+                </aside>
             </div>
+        </section>
 
-            <!-- BMI -->
+        <section class="section page-width skills-section" id="skills" aria-labelledby="skills-title">
+            <div class="section-intro" data-reveal>
+                <p class="section-index">02 <span>/</span> THE TOOLKIT</p>
+                <h2 id="skills-title">Tools I use to make <em>ideas real.</em></h2>
+                <p class="section-summary">A practical toolkit drawn from my résumé and the technologies used in my public projects.</p>
+            </div>
+            <div class="skill-groups">
+                <article class="skill-group" data-reveal>
+                    <span class="skill-number">01</span>
+                    <h3>Languages</h3>
+                    <ul class="tag-list">
+                        <li>Python</li><li>JavaScript</li><li>C <span>(basic)</span></li>
+                    </ul>
+                </article>
+                <article class="skill-group" data-reveal>
+                    <span class="skill-number">02</span>
+                    <h3>Web &amp; application</h3>
+                    <ul class="tag-list">
+                        <li>HTML</li><li>CSS</li><li>React</li><li>TypeScript</li><li>Node.js</li><li>Flask</li><li>FastAPI</li><li>Ink</li><li>Tailwind CSS</li>
+                    </ul>
+                </article>
+                <article class="skill-group" data-reveal>
+                    <span class="skill-number">03</span>
+                    <h3>Data &amp; APIs</h3>
+                    <ul class="tag-list">
+                        <li>MySQL</li><li>SQLite</li><li>SQLAlchemy</li><li>REST APIs</li>
+                    </ul>
+                </article>
+                <article class="skill-group" data-reveal>
+                    <span class="skill-number">04</span>
+                    <h3>Tools &amp; workflow</h3>
+                    <ul class="tag-list">
+                        <li>Git</li><li>GitHub</li><li>VS Code</li><li>PyCharm</li><li>Tkinter</li><li>Vite</li><li>pytest</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
 
-            <div class="project-card">
-
-                <h3>
-                    ⚖ BMI Tracker & Analytics
-                </h3>
-
-                <p>
-
-                    Advanced BMI calculator featuring graphical
-                    visualization, JSON-based history storage,
-                    dashboard insights and health tracking.
-
-                </p>
-
-                <div class="project-buttons">
-
-                    <a href="https://github.com/alok-rana10/BMI_Calculator"
-                        target="_blank"
-                        class="github-btn">
-
-                        GitHub
-
-                    </a>
-
+        <section class="section page-width work-section" id="work" aria-labelledby="work-title">
+            <div class="work-heading" data-reveal>
+                <div class="section-intro">
+                    <p class="section-index">03 <span>/</span> SELECTED WORK</p>
+                    <h2 id="work-title">Projects and <em>community work.</em></h2>
                 </div>
-
+                <a class="text-link" href="https://github.com/alok-rana10?tab=repositories" target="_blank" rel="noopener noreferrer">All repositories <span aria-hidden="true">↗</span></a>
             </div>
 
-            <!-- Password Generator -->
+            <div class="projects-grid">
+                <article class="project-card project-featured" data-reveal>
+                    <div class="project-topline">
+                        <span class="project-kind">01 <span>/</span> DEFENSIVE SECURITY</span>
+                        <span class="project-arrow" aria-hidden="true">↗</span>
+                    </div>
+                    <div class="project-feature-layout">
+                        <div class="project-copy">
+                            <h3>CyberShield</h3>
+                            <p>A defensive monitoring and assessment platform for authorized environments, bringing security-header analysis, file-integrity monitoring, log analysis, and policy-restricted network diagnostics into one place.</p>
+                            <ul class="project-tags" aria-label="Technologies">
+                                <li>Python</li><li>FastAPI</li><li>React</li><li>TypeScript</li>
+                            </ul>
+                            <a class="project-link" href="https://github.com/alok-rana10/CyberShield" target="_blank" rel="noopener noreferrer">Explore repository <span aria-hidden="true">↗</span></a>
+                        </div>
+                        <div class="project-visual cyber-visual" aria-hidden="true">
+                            <span class="orbit orbit-one"></span><span class="orbit orbit-two"></span>
+                            <span class="orbit-core">CS</span>
+                            <span class="orbit-node node-one">HEADERS</span>
+                            <span class="orbit-node node-two">INTEGRITY</span>
+                            <span class="orbit-node node-three">LOGS</span>
+                            <span class="orbit-node node-four">NETWORK</span>
+                            <span class="visual-caption">DEFENSIVE BY DESIGN</span>
+                        </div>
+                    </div>
+                </article>
 
-            <div class="project-card">
+                <article class="project-card project-attendance" data-reveal>
+                    <div class="project-topline">
+                        <span class="project-kind">02 <span>/</span> DATA-DRIVEN WEB APP</span>
+                        <span class="project-arrow" aria-hidden="true">↗</span>
+                    </div>
+                    <div class="project-mini-visual attendance-visual" aria-hidden="true">
+                        <div class="mini-window">
+                            <div class="mini-window-head"><span></span><span></span><span></span><b>ATTENDANCE / OVERVIEW</b></div>
+                            <div class="mini-window-body">
+                                <span class="mini-bar mini-bar-tall"></span><span class="mini-bar"></span><span class="mini-bar mini-bar-mid"></span><span class="mini-bar mini-bar-short"></span>
+                                <div class="mini-data-lines"><i></i><i></i><i></i></div>
+                            </div>
+                        </div>
+                    </div>
+                    <h3>Student Attendance System</h3>
+                    <p>A Flask and MySQL application for managing attendance, analyzing shortages, and producing role-based dashboards and reports.</p>
+                    <ul class="project-tags" aria-label="Technologies">
+                        <li>Python</li><li>Flask</li><li>MySQL</li><li>Chart.js</li>
+                    </ul>
+                    <a class="project-link" href="https://github.com/alok-rana10/attendance-monitoring-system" target="_blank" rel="noopener noreferrer">Explore repository <span aria-hidden="true">↗</span></a>
+                </article>
 
-                <h3>
-                    🔐 Password Generator
-                </h3>
+                <article class="project-card project-akkco" data-reveal>
+                    <div class="project-topline">
+                        <span class="project-kind">03 <span>/</span> OPEN-SOURCE HACKATHON PROJECT</span>
+                        <span class="project-arrow" aria-hidden="true">↗</span>
+                    </div>
+                    <div class="project-mini-visual akkco-visual" aria-hidden="true">
+                        <div class="akkco-diagram">
+                            <span class="akkco-node">MODEL</span>
+                            <span class="akkco-connector"></span>
+                            <span class="akkco-node akkco-node-main">AGENT LOOP</span>
+                            <span class="akkco-connector"></span>
+                            <span class="akkco-node">TOOLS</span>
+                        </div>
+                        <div class="akkco-modules"><span>CONTEXT</span><span>MEMORY</span><span>TERMINAL</span></div>
+                    </div>
+                    <h3>Akkco Code</h3>
+                    <p>Team lead for Tech Titans at the Hacktoberfest Hack Day. We built a modular terminal-based coding assistant with a provider-neutral agent runtime, repository tools, and persistent conversation memory.</p>
+                    <ul class="project-tags" aria-label="Technologies">
+                        <li>TypeScript</li><li>Node.js</li><li>Ink / React</li><li>SQLite</li>
+                    </ul>
+                    <p class="project-credit">Team Lead · Tech Titans <span>·</span> Hacktoberfest Hack Day (MLH) <span>·</span> MIT License</p>
+                    <a class="project-link" href="https://github.com/me-hem/Akkco-Code" target="_blank" rel="noopener noreferrer">Explore repository <span aria-hidden="true">↗</span></a>
+                </article>
 
-                <p>
+                <article class="project-card project-contribution" data-reveal>
+                    <div class="project-topline">
+                        <span class="project-kind">04 <span>/</span> COMMUNITY CONTRIBUTION</span>
+                        <span class="project-arrow" aria-hidden="true">↗</span>
+                    </div>
+                    <div class="project-mini-visual anvexo-visual" aria-hidden="true">
+                        <span class="anvexo-label">ENGINEERING WORKFLOW</span>
+                        <div class="anvexo-pipeline">
+                            <span>INVESTIGATE</span><i></i><span>VERIFY</span><i></i><span>REPORT</span>
+                        </div>
+                        <div class="anvexo-status"><span>STAGE FAILURE</span><b>RECOVERED + REPORTED</b></div>
+                    </div>
+                    <h3>ANVEXO</h3>
+                    <p>Contributed workflow-stage failure reporting and recovery tests, and helped document the project’s independent contributor pull-request workflow.</p>
+                    <ul class="project-tags" aria-label="Technologies">
+                        <li>TypeScript</li><li>Node.js</li><li>Vitest</li>
+                    </ul>
+                    <div class="project-links">
+                        <a class="project-link project-link-muted" href="https://github.com/dr5t/ANVEXO" target="_blank" rel="noopener noreferrer">Repository <span aria-hidden="true">↗</span></a>
+                        <a class="project-link" href="https://github.com/dr5t/ANVEXO/pull/10" target="_blank" rel="noopener noreferrer">Merged PR <span aria-hidden="true">↗</span></a>
+                        <a class="project-link project-link-muted" href="https://github.com/dr5t/ANVEXO/commit/63bb00a105fa1d219d5405b2dcbe9eb8639e32c3" target="_blank" rel="noopener noreferrer">Workflow commit <span aria-hidden="true">↗</span></a>
+                    </div>
+                </article>
+            </div>
+        </section>
 
-                    Secure password generator with custom length,
-                    symbols, numbers and copy-to-clipboard support.
-
-                </p>
-
-                <div class="project-buttons">
-
-                    <a href="https://github.com/alok-rana10/password_generator"
-                        target="_blank"
-                        class="github-btn">
-
-                        GitHub
-
-                    </a>
-
+        <section class="github-band" aria-labelledby="github-title">
+            <div class="page-width github-inner" data-reveal>
+                <div>
+                    <p class="section-index">OPEN SOURCE <span>/</span> ON GITHUB</p>
+                    <h2 id="github-title">The code is the <em>proof.</em></h2>
+                    <p>Browse the source, explore the details, and follow what I'm building next.</p>
                 </div>
-
+                <a class="button button-outline" href="https://github.com/alok-rana10" target="_blank" rel="noopener noreferrer">Visit my GitHub <span aria-hidden="true">↗</span></a>
             </div>
+        </section>
 
-            <!-- View More -->
-
-            <div class="project-card view-more-card">
-
-                <h3>
-                    🌐 More Projects
-                </h3>
-
-                <p>
-
-                    Explore all repositories, source code and
-                    upcoming projects on my GitHub profile.
-
-                </p>
-
-                <a href="https://github.com/alok-rana10?tab=repositories"
-                    target="_blank"
-                    class="view-more-btn">
-
-                    View All Projects →
-
-                </a>
-
+        <section class="section page-width journey-section" id="journey" aria-labelledby="journey-title">
+            <div class="section-intro" data-reveal>
+                <p class="section-index">04 <span>/</span> EXPERIENCE &amp; EDUCATION</p>
+                <h2 id="journey-title">Learning by doing, <em>building as I go.</em></h2>
             </div>
-
-        </div>
-
-    </section>
-
-    <!-- Experience -->
-
-    <section id="experience" class="experience section">
-
-        <div class="section-heading">
-
-            <span>Experience</span>
-
-            <h2>Internships & Learning Journey</h2>
-
-        </div>
-
-        <div class="experience-grid">
-
-            <div class="glass-card">
-
-                <h3>
-                    CodeAlpha
-                </h3>
-
-                <p>
-                    Python Developer Intern
-                </p>
-
+            <div class="journey-grid">
+                <div class="journey-column" data-reveal>
+                    <h3 class="column-label">EXPERIENCE</h3>
+                    <article class="journey-item">
+                        <span class="journey-marker" aria-hidden="true"></span>
+                        <div>
+                            <p class="journey-meta">VIRTUAL INTERNSHIP <span>/</span> PYTHON</p>
+                            <h4>CodeAlpha</h4>
+                            <p>Python Intern</p>
+                        </div>
+                    </article>
+                    <article class="journey-item">
+                        <span class="journey-marker" aria-hidden="true"></span>
+                        <div>
+                            <p class="journey-meta">VIRTUAL INTERNSHIP <span>/</span> PYTHON</p>
+                            <h4>Oasis Infobyte</h4>
+                            <p>Python Intern</p>
+                        </div>
+                    </article>
+                    <div class="recognition-note">
+                        <span class="micro-label">RECOGNITION LISTED ON RÉSUMÉ</span>
+                        <p>Letter of Recommendation — CodeAlpha<br>Star Performer — Oasis Infobyte</p>
+                    </div>
+                </div>
+                <div class="journey-column education-column" data-reveal>
+                    <h3 class="column-label">EDUCATION</h3>
+                    <article class="journey-item">
+                        <span class="journey-marker" aria-hidden="true"></span>
+                        <div>
+                            <p class="journey-meta">EXPECTED <time datetime="2029">2029</time></p>
+                            <h4>B.Tech, Computer Science &amp; Engineering</h4>
+                            <p>Uttaranchal University</p>
+                            <p class="journey-location">Dehradun, India</p>
+                        </div>
+                    </article>
+                    <div class="education-note">
+                        <span class="micro-label">CURRENT DIRECTION</span>
+                        <p>Growing as a software developer through practical work across web development, Python, and defensive security.</p>
+                    </div>
+                </div>
             </div>
+        </section>
 
-            <div class="glass-card">
-
-                <h3>
-                    Oasis Infobyte
-                </h3>
-
-                <p>
-                    Python Internship
-                </p>
-
+        <section class="contact-section" id="contact" aria-labelledby="contact-title">
+            <div class="page-width contact-inner" data-reveal>
+                <p class="section-index">05 <span>/</span> HAVE A PROJECT IN MIND?</p>
+                <h2 id="contact-title">Let's make something <em>matter.</em></h2>
+                <p class="contact-copy">For professional enquiries, project conversations, or a good exchange of ideas, reach out.</p>
+                <a class="contact-email" href="mailto:ranaalok707@gmail.com">ranaalok707@gmail.com <span aria-hidden="true">↗</span></a>
+                <div class="contact-socials">
+                    <a href="https://www.linkedin.com/in/alok-rana-219942371/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+                    <a href="https://github.com/alok-rana10" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                </div>
             </div>
+        </section>
+    </main>
 
-            <div class="glass-card">
-
-                <h3>
-                    InternSpark
-                </h3>
-
-                <p>
-                    Frontend Development Internship
-                </p>
-
-            </div>
-
+    <footer class="site-footer">
+        <div class="page-width footer-inner">
+            <a class="brand footer-brand" href="#home"><span class="brand-mark" aria-hidden="true">A</span><span>Alok Rana<span class="brand-period">.</span></span></a>
+            <p>Designed and built with intention.</p>
+            <p class="copyright">© <span id="current-year">2026</span> Alok Rana</p>
         </div>
-
-    </section>
-
-    <!-- Contact -->
-
-    <section id="contact" class="contact section">
-
-        <div class="section-heading">
-
-            <span>Contact</span>
-
-            <h2>Let's Build Something Great</h2>
-
-        </div>
-
-        <div class="contact-box">
-
-            <a href="mailto:ranaalok707@gmail.com">
-                <i class="ri-mail-line"></i>
-                Email
-            </a>
-
-            <a href="https://github.com/alok-rana10"
-                target="_blank">
-
-                <i class="ri-github-fill"></i>
-                GitHub
-
-            </a>
-
-            <a href="https://www.linkedin.com/in/alok-rana-219942371/"
-                target="_blank">
-
-                <i class="ri-linkedin-box-fill"></i>
-                LinkedIn
-
-            </a>
-
-            <a href="https://www.instagram.com/al.ok_17/"
-                target="_blank">
-
-                <i class="ri-instagram-line"></i>
-                Instagram
-
-            </a>
-
-        </div>
-
-    </section>
-
-    <!-- Footer -->
-
-    <footer>
-
-        <h3>
-            Alok Rana
-        </h3>
-
-        <p>
-            Frontend Developer • Python Developer
-        </p>
-
-        <div class="footer-links">
-
-            <a href="https://github.com/alok-rana10"
-                target="_blank">
-
-                GitHub
-
-            </a>
-
-        </div>
-
-        <p class="copyright">
-
-            © 2026 Alok Rana.
-            All Rights Reserved.
-
-        </p>
-
     </footer>
-
-    <script src="script.js"></script>
-
 </body>
-
 </html>
-```
